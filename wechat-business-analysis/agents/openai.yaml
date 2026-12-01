@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信聊天与业务分析"
+  short_description: "本机授权聊天获取、私密检索与有证据的业务机会及行动分析"
+  default_prompt: "使用 $wechat-business-analysis 在明确授权范围内处理本机微信聊天，并按获准的 AI 方式生成带证据的业务行动报告。"

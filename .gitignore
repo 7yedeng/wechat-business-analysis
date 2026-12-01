@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+# never commit real exports, indexes, or credentials
+exports/
+library-*/
+*.db
+*.db-wal
+*.db-shm
+chat.json
+chat.html
+chat.md
+verification.json
+manifest.json
